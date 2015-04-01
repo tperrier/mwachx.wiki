@@ -2,6 +2,10 @@
 Mobile WACh<sub>x</sub> is a web-based platform for tracking participants in a randomized control trial and managing incoming and outgoing SMS for those participants. This guide gives some details about how to the code is setup.
 
 ## Style Guide
+
+https://github.com/johnpapa/angular-styleguide
+
+
 The overarching goal for any of the style guidelines in this document are to make the code more readable and maintainable. There are two obvious ommissions in this document: inline documentation in the code, and testing. Here are a few general thoughts to guide us before we jump into specific thoughts for different languages:
   
   - The goal is reduced code and increased reability.
