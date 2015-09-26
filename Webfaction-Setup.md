@@ -1,5 +1,5 @@
 # Webfaction Setup
-We are in the process of moving our deployment servers from the free accounts on [Openshift][1] to [Webfaction][2].  This document servers as a reference for how we did this.
+We are in the process of moving our deployment servers from the free accounts on [Openshift](https://www.openshift.com/) to [Webfaction](https://www.webfaction.com/).  This document servers as a reference for how we did this.
 
 ## Webfaction Git
 We are not using the http git application on webfaction and will access everything over ssh. Instead of git repos living in ~/webapps/git we will make a ~/git directory for them.
@@ -44,7 +44,7 @@ git merge webfaction/master -s recursive -X ours
 git push webfaction HEAD
 ```
 
-
-
-[1]: https://www.openshift.com/ "Openshift"
-[2]: https://www.webfaction.com/ "Webfaction"
+## Other Useful Links
+1. [Environmental Variables in Apache](https://community.webfaction.com/questions/16196/how-to-set-environment-variables-which-should-be-set-in-etcprofile)
+1. [Working with Python on Webfaction](https://docs.webfaction.com/software/python.html)
+1. [Django Setup STATIC_ROOT](https://docs.webfaction.com/software/django/config.html)
