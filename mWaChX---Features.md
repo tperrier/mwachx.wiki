@@ -15,6 +15,7 @@
   - [x] Validation on study_id, ANC # and phonenumber
   - [x] Remove Send Time and Send Day if Control
   - [x] Set date periods 
+- [ ] Admin interface 
   - [x] Show error message if same study_id or phonenumber 
   - [x] Send Welcome Message
   - [x] Go to new participants page
