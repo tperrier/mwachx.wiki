@@ -1,0 +1,39 @@
+- [x] Home Screen
+ - [x] Message Count - total of pending incoming messages
+   - [x] Link to participants page
+ - [ ] Visit Count - total of visits and bookchecks for today
+   - [x] Mark visit as seen but not attended
+   - [x] Mark visit as attended
+   - [x] Visits appear in Today's Visit section from scheduled until a week later
+   - [ ] Bookchecks appear daily
+ - [x] Translation Count - total untranslated messages
+   - [x] Can translate messages from the translation page
+   - [x] Can mark translated messages for re-translation. 
+ - [x] Calls Count - total one-month and one year calls
+   - [x] Mark Call as "Phone Off", "No Answer", "Answered"
+- [x] Enrolment
+  - [x] Validation on study_id, ANC # and phonenumber
+  - [x] Remove Send Time and Send Day if Control
+  - [x] Set date periods 
+  - [x] Show error message if same study_id or phonenumber 
+  - [x] Send Welcome Message
+  - [x] Go to new participants page
+  - [X] Upcoming Visits Page
+- [ ] Participant List
+  - [x] Search by participant 
+  - [ ] Buttons to filter by Pregnant/Post-partum, Study Group, ect 
+- [ ] Participant Details Page
+  - [x] Mark message as viewed or reply to. Set related and topic
+  - [x] View and edit participant details
+  - [x] Send message and make calls
+  - [x] View visit history, make new visits, edit current visits
+  - [ ] View and add notes
+  - [ ] Record data on delivery 
+  - [ ] Stop messaging 
+- [ ] Automated Message
+ - [ ] Select by key
+ - [x] Select for participant
+ - [ ] Import from Excel file
+- [ ] Cron Jobs
+ - [ ] Send daily messages
+ - [ ] Change Post -> Over
