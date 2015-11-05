@@ -1,0 +1,1 @@
+The _Participant Details_ page is the main display for individual participants and located at /participants/:study_id:
