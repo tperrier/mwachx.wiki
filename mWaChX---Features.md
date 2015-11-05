@@ -22,6 +22,7 @@
 - [ ] Participant List
   - [x] Search by participant 
   - [ ] Buttons to filter by Pregnant/Post-partum, Study Group, ect 
+  - [ ] Show only active participants at first
 - [ ] Participant Details Page
   - [x] Mark message as viewed or reply to. Set related and topic
   - [x] View and edit participant details
