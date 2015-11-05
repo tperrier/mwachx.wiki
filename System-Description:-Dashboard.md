@@ -17,7 +17,7 @@ The Home Screen is a collection of action buttons notifying the logged in user o
 
 ## Action Buttons
 * Enroll Participant
-* Upcoming Visits
+* Upcoming Visits - list all visits in the next two weeks.
 * Find a participant
 
 # Pending Messages
