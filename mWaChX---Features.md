@@ -24,14 +24,14 @@
   - [x] Search by participant 
   - [ ] Buttons to filter by Pregnant/Post-partum, Study Group, ect 
   - [ ] Show only active participants at first
-- [ ] Participant Details Page
+- [x] Participant Details Page
   - [x] Mark message as viewed or reply to. Set related and topic
   - [x] View and edit participant details
   - [x] Send message and make calls
   - [x] View visit history, make new visits, edit current visits
-  - [ ] View and add notes
-  - [ ] Record data on delivery 
-  - [ ] Stop messaging 
+  - [x] View and add notes
+  - [x] Record data on delivery 
+  - [x] Stop messaging 
 - [ ] Automated Message
  - [ ] Select by key
  - [x] Select for participant
